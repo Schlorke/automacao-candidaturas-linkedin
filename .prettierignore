@@ -1,0 +1,8 @@
+node_modules
+*.pdf
+*.log
+log_candidaturas.json
+relatorio_vagas_remotas.txt
+harry-schlorke-curriculo.pdf
+
+

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Logs e dados gerados
+data/*.json
+data/*.txt
+!data/.gitkeep
+
+# Contextos temporários
+data/contexto_ajuda_visual.json
+data/ajuda_visual_concluida.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (se houver)
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+
+# Build
+dist/
+build/
+*.egg-info/

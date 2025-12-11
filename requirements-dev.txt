@@ -1,0 +1,12 @@
+# Ferramentas de desenvolvimento e qualidade de código
+# Inclui todas as dependências principais + ferramentas de dev
+-r requirements.txt
+
+# Linting e formatação
+ruff>=0.1.0
+black>=23.0.0
+
+# Testes (opcional - adicione quando necessário)
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+

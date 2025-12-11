@@ -1,0 +1,67 @@
+---
+alwaysApply: true
+---
+
+# Cursor Rules - Sistema de Automação de Candidaturas LinkedIn
+
+## 📋 CONTEXTO PRINCIPAL
+
+**SEMPRE consulte `AGENTS.md` (MAIÚSCULO) na raiz do projeto antes de fazer qualquer alteração ou sugestão.**
+
+O arquivo `AGENTS.md` contém:
+
+- Contexto completo do sistema
+- Estrutura do projeto
+- Mapa de documentação
+- Algoritmos e lógica
+- Referências a todos os arquivos importantes
+
+## 🎯 REGRAS PRINCIPAIS
+
+1. **Sempre leia `AGENTS.md` (MAIÚSCULO) primeiro** quando precisar entender o sistema
+2. **Consulte a documentação em `docs/`** antes de fazer suposições
+3. **Use os caminhos corretos**: `src/` para código, `docs/` para documentação, `data/` para logs
+4. **Não invente funcionalidades** - consulte a documentação organizada
+5. **Siga a estrutura do projeto** - arquivos estão organizados por categoria
+
+## 📚 MAPA DE DOCUMENTAÇÃO
+
+### Quando precisar de informações:
+
+- **Como usar**: `docs/guides/GUIA_EXECUCAO_AUTOMACAO.md`
+- **Estratégia**: `docs/strategies/ESTRATEGIA_CANDIDATURA_LINKEDIN.md`
+- **Templates**: `docs/strategies/TEMPLATES_MENSAGENS.md`
+- **Problemas**: `docs/guides/LIMITACAO_AUTOMACAO.md` e `docs/guides/SOLUCAO_FINAL.md`
+- **Técnico**: `docs/references/AUTOMACAO_VAGAS_REMOTAS.md`
+- **Índice**: `docs/README.md`
+
+## 🏗️ ESTRUTURA DO PROJETO
+
+```
+Vagas/
+├── AGENTS.md          # ⭐ CONTEXTO PRINCIPAL - RECONHECIDO AUTOMATICAMENTE PELO CURSOR
+├── README.md          # Documentação principal
+├── src/               # Código fonte
+├── docs/              # Documentação organizada
+├── data/              # Logs e relatórios
+└── assets/            # Arquivos estáticos
+```
+
+## ⚠️ IMPORTANTE
+
+- **NUNCA** invente funcionalidades sem consultar `AGENTS.md`
+- **SEMPRE** verifique a documentação antes de sugerir mudanças
+- **USE** os caminhos corretos da estrutura organizada
+- **CONSULTE** `AGENTS.md` (MAIÚSCULO) para contexto completo do sistema
+
+## 🔄 FLUXO DE TRABALHO RECOMENDADO
+
+1. Leia `AGENTS.md` (MAIÚSCULO) para contexto completo
+2. Consulte `docs/README.md` para navegação
+3. Verifique arquivos específicos em `docs/` conforme necessário
+4. Use `src/` para código fonte
+5. Verifique `data/` para logs e contexto de ajuda visual
+
+---
+
+**O Cursor reconhece automaticamente `AGENTS.md` (MAIÚSCULO) na raiz do projeto.**
